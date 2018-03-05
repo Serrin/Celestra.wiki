@@ -7,4 +7,8 @@
 
 **Welcome to the Celestra wiki!**
 
-The content is under construction. :)
+Under construction. :)
+
+Content:
+
+- [Coding standard](https://github.com/Serrin/Celestra/wiki/Celestra-coding-standard)
