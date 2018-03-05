@@ -1,0 +1,1 @@
+_Copyright (c) 2017 Ferenc Czigler_
