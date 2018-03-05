@@ -12,7 +12,7 @@
 5. Use single space after the IFs, LOOPs, etc.
 6. Use single space before and after the operators.
 
-    if (x < 10) { str = "smaller"; }
+     if (x < 10) { str = "smaller"; }
 
 7. No basic indentation in the JS closure functions.
     (function(window,document){
