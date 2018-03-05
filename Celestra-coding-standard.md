@@ -11,6 +11,7 @@
 4. Remove the line ending whitespaces.
 5. Use single space after the IFs, LOOPs, etc.
 6. Use single space before and after the operators.
+
     if (x < 10) { str = "smaller"; }
 
 7. No basic indentation in the JS closure functions.
@@ -29,9 +30,11 @@
 ## Apostrophes
 
 1. Use double apostrophes (") instead of simple apostrophes (') in the JS code.
+
     e("ERROR(" + error.code + "): " + error.message);
 
 2. Use simple apostrophes (') in the HTML code at the object events.
+
     <button onclick='var forEach2 = toFunction([].forEach, "argument2");'>Try</button>
 
 3. Use double apostrophes (") in the HTML code in any other cases.
