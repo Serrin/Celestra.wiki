@@ -22,15 +22,15 @@
 
 * No basic indentation in the JS closure functions.
 
+      (function(window,document){     
+          
+      var Celestra={};   
+       
+      if (typeof window !== "undefined") {
+        window.Celestra = Celestra;
+      }
     
-    (function(window,document){
-    var Celestra={};
-    
-    if (typeof window !== "undefined") {
-      window.Celestra = Celestra;
-    }
-    
-    }(window,document));
+      }(window,document));
     
 
 ***
