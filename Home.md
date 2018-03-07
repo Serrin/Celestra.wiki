@@ -7,7 +7,7 @@
 
 **Welcome to the Celestra wiki!**
 
-Under construction.
+The wiki is under construction.
 
 ## Table of contents
 
